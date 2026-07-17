@@ -1,24 +1,35 @@
 ## Hey there 👋
 
-I’m **Krishna** — a developer & designer blending **code, art, and culture**.  
-I craft digital experiences that are both functional and visually refined, inspired by **Japanese, Arabic, and Indian** aesthetics.  
+I’m **Krishna** — full‑stack & AI engineer, but honestly? I just like building things that work.  
+Backend, frontend, AI automation… I do whatever it takes to get a product shipped.
 
-Outside of coding, I’m into **chess ♟️**, **sports 🏀🥋**, and **anime 🎮** — always learning, creating, and balancing the board.
+Right now I'm freelancing, cooking up AI‑powered tools, and always down for a cool project with founders who move fast.  
+Oh, and I speak Dutch, English, and I'm almost there with Spanish 🇪🇸.
 
-> “Balance the board. Design the future.”
+---
 
-**Languages:** Dutch 🇳🇱 · English 🇬🇧 · (almost) Spanish 🇪🇸
-
-
-## 🧠 Skills
+## 🧰 What I work with
 
 **Frontend:** HTML · CSS · JavaScript · Bootstrap · Tailwind · Next.js  
 **Backend:** PHP (Symfony) · Node.js · SQL  
-**Game Dev:** Unity · C#  
+**AI & automation:** Twilio · ElevenLabs · OpenAI APIs · building pipelines  
+**Game dev:** Unity · C#  
 **Design:** Photoshop · Illustrator · Lightroom · Premiere Pro · Canva · Affinity · UI/UX · Sketchup 3D
 
+---
 
-## 📬 Contact
+## 📬 Hit me up
+
 💌 [kas.bihari@gmail.com](mailto:kas.bihari@gmail.com)  
 🌐 [kasbihari.github.io](https://kasbihari.github.io)  
-🔗 [LinkedIn](https://linkedin.com/in/krishnabihari)
+🔗 [LinkedIn](https://linkedin.com/in/krishna-bihari)
+
+---
+
+## 🧩 Off‑screen
+
+Chess ♟️ · Taekwondo · Kickboxing · Muay Thai 🥋 · Basketball 🏀 · Anime 🎮 · Automotive design
+
+---
+
+*“Always learning, always shipping.”*
