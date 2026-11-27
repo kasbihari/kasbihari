@@ -28,7 +28,7 @@ I speak Dutch and English, and I'm currently learning Spanish.
 
 - **2026 – now** — Developing an AI-powered outbound calling system from the ground up, focusing on real-time communication, backend architecture, database reliability, AI integrations, and automation.
 - **2024 – now** — Freelance Software Developer. Building applications, internal tools, and automation solutions while exploring new technologies and turning ideas into working products.
-- **2023 – now** — Software Development student at ROC Mondriaan, The Hague. Developing a strong foundation in software engineering, full-stack development, databases, and application architecture. Planning to continue with Applied Data Science & AI at The Hague University of Applied Sciences.
+- **2023 – now** — Software Development student at ROC Mondriaan, The Hague. Developing a strong foundation in software engineering, full-stack development, databases, and application architecture.
 - **2022 – 2023** — Started exploring programming and building my first projects. Learned primarily through experimentation, problem-solving, and hands-on development.
 
 ---
