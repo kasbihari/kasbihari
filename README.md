@@ -35,6 +35,5 @@ I speak Dutch and English, and I'm currently learning Spanish.
 
 ## Let's connect
 
-💌 [kas.bihari@gmail.com](mailto:kas.bihari@gmail.com)  
-🌐 [Portfolio]([https://kasbihari.github.io](https://krishnabihari.vercel.app))  
+💌 [kas.bihari@gmail.com](mailto:kas.bihari@gmail.com)    
 🔗 [LinkedIn](https://linkedin.com/in/krishna-bihari)
